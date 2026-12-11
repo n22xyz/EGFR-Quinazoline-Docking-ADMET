@@ -1,0 +1,11 @@
+~$*.docx
+~$*.xlsx
+*.docx
+*.xlsx
+*.dsv
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+__pycache__/
+*.pyc
