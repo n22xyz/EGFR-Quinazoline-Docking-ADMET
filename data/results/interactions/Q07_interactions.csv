@@ -1,0 +1,13 @@
+Name,Visible,Color,Parent,Distance,Category,Types,From,From Chemistry,To,To Chemistry,Theta,Angle Deviation,Theta 2,Gamma,Closet Atom Distance
+A:LYS721:NZ - B:LIG1,Yes,255 150 0,Ligand Non-bond Monitor,4.68695,Electrostatic,Pi-Cation,A:LYS721:NZ,Positive,B:LIG1,Pi-Orbitals,33.245,,,,
+A:ASP831:OD1 - B:LIG1,Yes,255 150 0,Ligand Non-bond Monitor,4.03294,Electrostatic,Pi-Anion,A:ASP831:OD1,Negative,B:LIG1,Pi-Orbitals,38.402,,,,
+A:ASP831:OD2 - B:LIG1,Yes,255 150 0,Ligand Non-bond Monitor,4.72319,Electrostatic,Pi-Anion,A:ASP831:OD2,Negative,B:LIG1,Pi-Orbitals,36.886,,,,
+A:VAL702:HG13 - B:LIG1,Yes,200 100 255,Ligand Non-bond Monitor,2.84513,Hydrophobic,Pi-Sigma,A:VAL702:HG13,C-H,B:LIG1,Pi-Orbitals,20.813,16.166,,,
+A:MET742:SD - B:LIG1,Yes,255 200 0,Ligand Non-bond Monitor,4.92321,Other,Pi-Sulfur,A:MET742:SD,Sulfur,B:LIG1,Pi-Orbitals,76.178,,,,
+A:PHE699 - B:LIG1,Yes,255 100 200,Ligand Non-bond Monitor,4.31577,Hydrophobic,Pi-Pi Stacked,A:PHE699,Pi-Orbitals,B:LIG1,Pi-Orbitals,30.503,,32.902,12.11,3.53
+A:PHE699 - B:LIG1:BR,Yes,255 200 255,Ligand Non-bond Monitor,3.78908,Hydrophobic,Pi-Alkyl,A:PHE699,Pi-Orbitals,B:LIG1:BR,Alkyl,,,,,
+B:LIG1 - A:VAL702,Yes,255 200 255,Ligand Non-bond Monitor,4.62389,Hydrophobic,Pi-Alkyl,B:LIG1,Pi-Orbitals,A:VAL702,Alkyl,,,,,
+B:LIG1 - A:ALA719,Yes,255 200 255,Ligand Non-bond Monitor,4.47916,Hydrophobic,Pi-Alkyl,B:LIG1,Pi-Orbitals,A:ALA719,Alkyl,,,,,
+B:LIG1 - A:LEU820,Yes,255 200 255,Ligand Non-bond Monitor,4.69512,Hydrophobic,Pi-Alkyl,B:LIG1,Pi-Orbitals,A:LEU820,Alkyl,,,,,
+B:LIG1 - A:LYS721,Yes,255 200 255,Ligand Non-bond Monitor,3.90195,Hydrophobic,Pi-Alkyl,B:LIG1,Pi-Orbitals,A:LYS721,Alkyl,,,,,
+B:LIG1 - A:LEU764,Yes,255 200 255,Ligand Non-bond Monitor,5.48569,Hydrophobic,Pi-Alkyl,B:LIG1,Pi-Orbitals,A:LEU764,Alkyl,,,,,

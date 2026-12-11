@@ -1,0 +1,17 @@
+Name,Visible,Color,Parent,Distance,Category,Types,From,From Chemistry,To,To Chemistry,Theta
+A:LYS721:NZ - B:LIG1,Yes,255 150 0,Ligand Non-bond Monitor,4.23696,Electrostatic,Pi-Cation,A:LYS721:NZ,Positive,B:LIG1,Pi-Orbitals,27.513
+A:ALA719 - B:LIG1:C,Yes,255 200 255,Ligand Non-bond Monitor,3.67118,Hydrophobic,Alkyl,A:ALA719,Alkyl,B:LIG1:C,Alkyl,
+B:LIG1:C - A:VAL702,Yes,255 200 255,Ligand Non-bond Monitor,4.30513,Hydrophobic,Alkyl,B:LIG1:C,Alkyl,A:VAL702,Alkyl,
+B:LIG1:C - A:LYS721,Yes,255 200 255,Ligand Non-bond Monitor,4.10763,Hydrophobic,Alkyl,B:LIG1:C,Alkyl,A:LYS721,Alkyl,
+B:LIG1:C - A:LYS721,Yes,255 200 255,Ligand Non-bond Monitor,3.97063,Hydrophobic,Alkyl,B:LIG1:C,Alkyl,A:LYS721,Alkyl,
+B:LIG1:C - A:MET742,Yes,255 200 255,Ligand Non-bond Monitor,5.44794,Hydrophobic,Alkyl,B:LIG1:C,Alkyl,A:MET742,Alkyl,
+B:LIG1:C - A:LEU764,Yes,255 200 255,Ligand Non-bond Monitor,4.11027,Hydrophobic,Alkyl,B:LIG1:C,Alkyl,A:LEU764,Alkyl,
+B:LIG1 - A:VAL702,Yes,255 200 255,Ligand Non-bond Monitor,4.17128,Hydrophobic,Pi-Alkyl,B:LIG1,Pi-Orbitals,A:VAL702,Alkyl,
+B:LIG1 - A:ALA719,Yes,255 200 255,Ligand Non-bond Monitor,5.0354,Hydrophobic,Pi-Alkyl,B:LIG1,Pi-Orbitals,A:ALA719,Alkyl,
+B:LIG1 - A:LEU820,Yes,255 200 255,Ligand Non-bond Monitor,4.99468,Hydrophobic,Pi-Alkyl,B:LIG1,Pi-Orbitals,A:LEU820,Alkyl,
+B:LIG1 - A:LEU694,Yes,255 200 255,Ligand Non-bond Monitor,5.10793,Hydrophobic,Pi-Alkyl,B:LIG1,Pi-Orbitals,A:LEU694,Alkyl,
+B:LIG1 - A:VAL702,Yes,255 200 255,Ligand Non-bond Monitor,5.28923,Hydrophobic,Pi-Alkyl,B:LIG1,Pi-Orbitals,A:VAL702,Alkyl,
+B:LIG1 - A:ALA719,Yes,255 200 255,Ligand Non-bond Monitor,4.80754,Hydrophobic,Pi-Alkyl,B:LIG1,Pi-Orbitals,A:ALA719,Alkyl,
+B:LIG1 - A:LEU820,Yes,255 200 255,Ligand Non-bond Monitor,4.84485,Hydrophobic,Pi-Alkyl,B:LIG1,Pi-Orbitals,A:LEU820,Alkyl,
+B:LIG1 - A:LYS721,Yes,255 200 255,Ligand Non-bond Monitor,4.37392,Hydrophobic,Pi-Alkyl,B:LIG1,Pi-Orbitals,A:LYS721,Alkyl,
+B:LIG1 - A:VAL702,Yes,255 200 255,Ligand Non-bond Monitor,4.14338,Hydrophobic,Pi-Alkyl,B:LIG1,Pi-Orbitals,A:VAL702,Alkyl,

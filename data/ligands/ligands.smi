@@ -1,0 +1,14 @@
+Clc1ccc(-c2nc(-c3ccccc3)c3ccccc3n2)cc1 Lig_01_4Cl
+O=[N+]([O-])c1ccc(-c2nc(-c3ccccc3)c3ccccc3n2)cc1 Lig_02_4NO2
+COc1ccc(cc1)c1nc2ccccc2c(n1)c1ccccc1 Lig_03_4OMe
+Fc1ccc(cc1)c1nc2ccccc2c(n1)c1ccccc1 Lig_04_4F
+CN(c1ccc(cc1)c1nc2ccccc2c(n1)c1ccccc1)C Lig_05_4NMe2
+COc1cccc(-c2nc(-c3ccccc3)c3ccccc3n2)c1O Lig_06_OMe_OH
+Brc1cccc(c1)c1nc2ccccc2c(n1)c1ccccc1 Lig_07_3Br
+Cc1ccc(cc1)c1nc2ccccc2c(n1)c1ccccc1 Lig_08_4Me
+COc1cc(cc(c1OC)OC)c1nc2ccccc2c(n1)c1ccccc1 Lig_09_Trimethoxy
+c1ccc(cc1)c1nc(nc2c1cccc2)c1cccs1 Lig_10_Thiophene
+c1ccc(cc1)c1nc(nc2c1cccc2)c1ccco1 Lig_11_Furan
+c1ccc(-c2nc(-c3ccncc3)nc3ccccc23)cc1 Lig_12_Pyridine
+Clc1ccc(-c2nc(-c3ccccc3)c3ccccc3n2)c(Cl)c1 Lig_13_diCl
+Cc1c(C)cccc1c1nc2ccccc2c(n1)c1ccccc1 Lig_14_2_6_diMe

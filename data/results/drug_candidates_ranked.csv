@@ -1,0 +1,15 @@
+Ligand_Code,Molecule,Binding_Affinity_kcal_mol,Ligand_Efficiency (LE),Lipophilic_Efficiency (LLE),MW,Consensus Log P,TPSA,GI absorption,Lipinski #violations,PAINS #alerts,Synthetic Accessibility
+Q08,Molecule 8,-10.45,0.435,2.44,330.81,5.21,25.78,High,1,0,2.45
+Q13,Molecule 13,-10.42,0.417,1.58,385.67,6.05,25.78,Low,1,0,2.49
+Q14,Molecule 14,-10.39,0.433,2.38,330.81,5.23,25.78,High,1,0,2.5
+Q07,Molecule 7,-10.29,0.429,1.93,395.68,5.6,25.78,High,1,0,2.5
+Q05,Molecule 5,-10.0,0.385,2.36,359.85,4.96,29.02,High,1,0,2.57
+Q01,Molecule 1,-9.986,0.434,2.4,316.78,4.91,25.78,High,1,0,2.31
+Q04,Molecule 4,-9.959,0.433,2.59,300.33,4.7,25.78,High,1,0,2.3
+Q06,Molecule 6,-9.882,0.38,2.65,362.81,4.58,55.24,High,0,0,2.59
+Q02,Molecule 2,-9.716,0.389,3.33,327.34,3.78,71.6,High,0,0,2.54
+Q12,Molecule 12,-9.701,0.422,2.95,317.77,4.15,38.67,High,0,0,2.29
+Q03,Molecule 3,-9.643,0.402,2.72,312.36,4.34,35.01,High,0,0,2.33
+Q11,Molecule 11,-9.536,0.433,2.68,306.75,4.3,38.92,High,0,0,2.59
+Q10,Molecule 10,-9.381,0.426,1.88,322.81,4.99,54.02,High,0,0,2.62
+Q09,Molecule 9,-9.208,0.318,1.83,406.86,4.91,53.47,High,0,0,2.84

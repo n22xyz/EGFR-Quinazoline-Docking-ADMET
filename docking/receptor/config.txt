@@ -1,0 +1,16 @@
+receptor = receptor.pdbqt
+ligand = ligand.pdbqt
+
+out = docked_out.pdbqt
+
+center_x = 22.014
+center_y = 0.253
+center_z = 52.794
+
+size_x = 24
+size_y = 20
+size_z = 20
+
+exhaustiveness = 32
+num_modes = 9
+energy_range = 3

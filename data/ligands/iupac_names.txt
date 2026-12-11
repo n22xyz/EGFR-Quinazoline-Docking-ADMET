@@ -1,0 +1,20 @@
+======================================================================
+           فهرست ساختار و نام‌های رسمی آیوپاک (IUPAC)
+======================================================================
+
+لیگاند lig_1 اسم آیوپاکش اینه: 4-phenyl-2-(4-chlorophenyl)-pyrimido[4,5-a]benzene
+لیگاند lig_2 اسم آیوپاکش اینه: 4-phenyl-2-(4-nitrophenyl)-pyrimido[4,5-a]benzene
+لیگاند lig_3 اسم آیوپاکش اینه: 4-phenyl-2-(4-methoxyphenyl)-pyrimido[4,5-a]benzene
+لیگاند lig_4 اسم آیوپاکش اینه: 4-phenyl-2-(4-fluorophenyl)-pyrimido[4,5-a]benzene
+لیگاند lig_5 اسم آیوپاکش اینه: 4-phenyl-2-(4-(dimethylamino)phenyl)-pyrimido[4,5-a]benzene
+لیگاند lig_6 اسم آیوپاکش اینه: 4-phenyl-2-(2-hydroxy-3-methoxyphenyl)-pyrimido[4,5-a]benzene
+لیگاند lig_7 اسم آیوپاکش اینه: 4-phenyl-2-(3-bromophenyl)-pyrimido[4,5-a]benzene
+لیگاند lig_8 اسم آیوپاکش اینه: 4-phenyl-2-(4-methylphenyl)-pyrimido[4,5-a]benzene
+لیگاند lig_9 اسم آیوپاکش اینه: 4-phenyl-2-(3,4,5-trimethoxyphenyl)-pyrimido[4,5-a]benzene
+لیگاند lig_10 اسم آیوپاکش اینه: 4-phenyl-2-(2-thienyl)-pyrimido[4,5-a]benzene
+لیگاند lig_11 اسم آیوپاکش اینه: 4-phenyl-2-(2-furyl)-pyrimido[4,5-a]benzene
+لیگاند lig_12 اسم آیوپاکش اینه: 4-phenyl-2-(4-pyridyl)-pyrimido[4,5-a]benzene
+لیگاند lig_13 اسم آیوپاکش اینه: 4-phenyl-2-(2,4-dichlorophenyl)-pyrimido[4,5-a]benzene
+لیگاند lig_14 اسم آیوپاکش اینه: 4-phenyl-2-(2,3-dimethylphenyl)-pyrimido[4,5-a]benzene
+
+======================================================================
